@@ -230,23 +230,3 @@ Deployment
 </div>
 
 <br/>
-
-### 🧠 Current Research Direction
-
-```text
-MRI Images
-    │
-    ▼
-Image Preprocessing
-    │
-    ▼
-Deep Learning Models
-    │
-    ▼
-Experimentation
-    │
-    ▼
-Optimization
-    │
-    ▼
-Dementia Classification
